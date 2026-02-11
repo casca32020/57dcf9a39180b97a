@@ -1,0 +1,341 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:45.11,0:01:47.78,Default,,0,0,0,,{\i1}Good morning, Night City!{\i0}
+Dialogue: 0,0:01:47.86,0:01:52.03,Default,,0,0,0,,{\i1}Rise and shine{\i0}\N{\i1}for a new day in the City of Dreams…{\i0}
+Dialogue: 0,0:01:52.62,0:01:54.75,Default,,0,0,0,,{\i1}Gonna be late to work again today.{\i0}
+Dialogue: 0,0:01:54.83,0:01:57.87,Default,,0,0,0,,{\i1}We've got gonks dreaming{\i0}\N{\i1}of becoming the next Weyland Boa Boa{\i0}
+Dialogue: 0,0:01:57.96,0:02:01.42,Default,,0,0,0,,{\i1}jamming up traffic for the rest of us!{\i0}
+Dialogue: 0,0:02:04.34,0:02:07.93,Default,,0,0,0,,{\i1}What is it about this City{\i0}\N{\i1}that keeps attracting…{\i0}
+Dialogue: 0,0:02:08.51,0:02:10.26,Default,,0,0,0,,{\i1}Never fear the risk!{\i0}
+Dialogue: 0,0:02:16.52,0:02:18.73,Default,,0,0,0,,{\i1}That's right…{\i0}
+Dialogue: 0,0:02:23.52,0:02:25.19,Default,,0,0,0,,{\i1}It's…{\i0}
+Dialogue: 0,0:02:25.28,0:02:26.20,Default,,0,0,0,,{\i1}Maine.{\i0}
+Dialogue: 0,0:02:26.28,0:02:29.70,Default,,0,0,0,,When did you last snarf anything? Here.
+Dialogue: 0,0:02:36.16,0:02:40.37,Default,,0,0,0,,Damn it, you're shaking. All that chrome's\Nmessing with your nerves.
+Dialogue: 0,0:02:40.46,0:02:44.34,Default,,0,0,0,,When this is all over, gotta refit,\Ngo lights back, reduce your load.
+Dialogue: 0,0:02:44.42,0:02:47.59,Default,,0,0,0,,It's just some jitters.\NThere's nothing to worry about.
+Dialogue: 0,0:02:48.80,0:02:50.30,Default,,0,0,0,,You can't keep this up, babe.
+Dialogue: 0,0:02:50.38,0:02:51.38,Default,,0,0,0,,Fuck that.
+Dialogue: 0,0:02:51.47,0:02:54.35,Default,,0,0,0,,A little metal ain't gonna be enough to--
+Dialogue: 0,0:02:55.47,0:02:56.60,Default,,0,0,0,,{\i1}Maine?{\i0}
+Dialogue: 0,0:02:56.68,0:02:58.35,Default,,0,0,0,,Hey! Maine!
+Dialogue: 0,0:02:58.43,0:03:02.60,Default,,0,0,0,,Fuck off! Ain't nobody\Ngonna set my limits but me.
+Dialogue: 0,0:03:02.69,0:03:05.11,Default,,0,0,0,,{\i1}Made it this goddamn far without trouble.{\i0}
+Dialogue: 0,0:03:05.19,0:03:07.48,Default,,0,0,0,,{\i1}I ain't about to backtrack now!{\i0}
+Dialogue: 0,0:03:07.57,0:03:09.11,Default,,0,0,0,,{\i1}Where's our fucking data?{\i0}
+Dialogue: 0,0:03:09.19,0:03:11.23,Default,,0,0,0,,{\i1}Kiwi's mid-dive, can't rush her.{\i0}\N{\i1}You know that!{\i0}
+Dialogue: 0,0:03:17.08,0:03:20.21,Default,,0,0,0,,ICE is harder to break through\Nthan I thought it'll be.
+Dialogue: 0,0:03:33.38,0:03:35.93,Default,,0,0,0,,Maine! Stop! Shit! What're you…
+Dialogue: 0,0:03:36.01,0:03:37.01,Default,,0,0,0,,Hey!
+Dialogue: 0,0:03:42.19,0:03:44.78,Default,,0,0,0,,Kiwi? Falco?
+Dialogue: 0,0:03:46.40,0:03:48.99,Default,,0,0,0,,You back with us?
+Dialogue: 0,0:03:49.07,0:03:50.28,Default,,0,0,0,,-Dorio?\N-Shit…
+Dialogue: 0,0:03:50.36,0:03:53.78,Default,,0,0,0,,What gives? What the hell happened?\NWe got jumped?
+Dialogue: 0,0:03:54.86,0:03:56.78,Default,,0,0,0,,And what happened to Kiwi--
+Dialogue: 0,0:03:58.87,0:04:02.21,Default,,0,0,0,,{\i1}The forecast{\i0}\N{\i1}shows heavy rainfall along the coast.{\i0}
+Dialogue: 0,0:04:02.29,0:04:04.29,Default,,0,0,0,,{\i1}Districts like Santo Domingo{\i0}\N{\i1}and Westbrook{\i0}
+Dialogue: 0,0:04:04.37,0:04:06.91,Default,,0,0,0,,{\i1}are most heavily affected{\i0}\N{\i1}and are likely to see showers{\i0}
+Dialogue: 0,0:04:07.00,0:04:08.63,Default,,0,0,0,,{\i1}from midnight to sunrise…{\i0}
+Dialogue: 0,0:04:08.71,0:04:10.42,Default,,0,0,0,,{\i1}So take the proper precautions.{\i0}
+Dialogue: 0,0:04:12.76,0:04:15.72,Default,,0,0,0,,What the fuck, Falco?\NYou can't just drop by and not…
+Dialogue: 0,0:04:16.55,0:04:19.26,Default,,0,0,0,,Ask Maine? Why? You're here.
+Dialogue: 0,0:04:19.35,0:04:22.23,Default,,0,0,0,,So just tell me… Hey! Huh?
+Dialogue: 0,0:04:27.65,0:04:30.03,Default,,0,0,0,,-I can't believe this shit.\N-Huh?
+Dialogue: 0,0:04:30.11,0:04:32.74,Default,,0,0,0,,You're saying Kiwi's out of commission?\NHow?
+Dialogue: 0,0:04:32.82,0:04:34.86,Default,,0,0,0,,She was working Tanaka, right?
+Dialogue: 0,0:04:34.95,0:04:36.45,Default,,0,0,0,,Something go way south?
+Dialogue: 0,0:04:36.53,0:04:38.24,Default,,0,0,0,,You should ask the gonk next to me.
+Dialogue: 0,0:04:38.32,0:04:39.20,Default,,0,0,0,,Fuck off.
+Dialogue: 0,0:04:40.37,0:04:44.75,Default,,0,0,0,,Maine punched her out when she ran\Ninto some ICE that snagged her. Lost it.
+Dialogue: 0,0:04:44.83,0:04:47.58,Default,,0,0,0,,-Huh?\N-To me, Maine needs his head checked.
+Dialogue: 0,0:04:47.67,0:04:50.97,Default,,0,0,0,,Easy, Maine, if you start losing it--
+Dialogue: 0,0:04:56.26,0:04:57.09,Default,,0,0,0,,Hey…
+Dialogue: 0,0:04:57.68,0:04:58.81,Default,,0,0,0,,"Losing it"?
+Dialogue: 0,0:04:58.89,0:05:01.10,Default,,0,0,0,,That's right. Cyberpsychosis.
+Dialogue: 0,0:05:10.69,0:05:12.36,Default,,0,0,0,,Maine, hold up!
+Dialogue: 0,0:05:12.44,0:05:13.57,Default,,0,0,0,,Uh… Hey.
+Dialogue: 0,0:05:14.44,0:05:17.48,Default,,0,0,0,,Dorio just told me. You know… But…
+Dialogue: 0,0:05:18.07,0:05:20.53,Default,,0,0,0,,You're gonna be all right, right?\NYou're not gonna end up like--
+Dialogue: 0,0:05:20.62,0:05:21.79,Default,,0,0,0,,All right?
+Dialogue: 0,0:05:22.45,0:05:25.49,Default,,0,0,0,,What's that mean, "all right"? Huh, kid?
+Dialogue: 0,0:05:25.58,0:05:27.62,Default,,0,0,0,,Not a cyber psycho?
+Dialogue: 0,0:05:28.96,0:05:31.25,Default,,0,0,0,,What? You think I might be losing my grip?
+Dialogue: 0,0:05:31.34,0:05:32.63,Default,,0,0,0,,Maine, I didn't mean to--
+Dialogue: 0,0:05:32.71,0:05:35.34,Default,,0,0,0,,Give me a solid, lay off.
+Dialogue: 0,0:05:35.42,0:05:37.67,Default,,0,0,0,,Mind your own biz for a fucking change.
+Dialogue: 0,0:05:41.64,0:05:43.93,Default,,0,0,0,,Think you're hot shit\Nbecause you're faster than me?
+Dialogue: 0,0:05:44.02,0:05:46.02,Default,,0,0,0,,Because you're sporting a Sandevistan?
+Dialogue: 0,0:05:46.10,0:05:48.64,Default,,0,0,0,,Well, that was supposed to be mine.
+Dialogue: 0,0:05:54.53,0:05:56.53,Default,,0,0,0,,I already made it this far.
+Dialogue: 0,0:05:56.61,0:06:01.03,Default,,0,0,0,,I won't do it. Ain't no way\NI'm gonna start downgrading. Not now.
+Dialogue: 0,0:06:01.66,0:06:04.66,Default,,0,0,0,,Can't stop hunting. No turning back.
+Dialogue: 0,0:06:05.50,0:06:08.67,Default,,0,0,0,,NCPD probably\Nsnooped out our trail already.
+Dialogue: 0,0:06:08.75,0:06:10.92,Default,,0,0,0,,We only got until morning, if that.
+Dialogue: 0,0:06:11.00,0:06:12.00,Default,,0,0,0,,You hearing me?
+Dialogue: 0,0:06:12.09,0:06:13.67,Default,,0,0,0,,I told you no!
+Dialogue: 0,0:06:13.75,0:06:16.21,Default,,0,0,0,,You're the one that needs to listen!
+Dialogue: 0,0:06:16.30,0:06:19.05,Default,,0,0,0,,He's Arasaka…
+Dialogue: 0,0:06:20.55,0:06:22.30,Default,,0,0,0,,Let's call it off.
+Dialogue: 0,0:06:22.39,0:06:24.43,Default,,0,0,0,,Let's go home, Lucy.
+Dialogue: 0,0:06:24.51,0:06:26.18,Default,,0,0,0,,Don't gotta do nothing if you don't wanna.
+Dialogue: 0,0:06:26.27,0:06:27.52,Default,,0,0,0,,Stay out of this, David!
+Dialogue: 0,0:06:27.60,0:06:29.69,Default,,0,0,0,,We can drop Tanaka where we nabbed him.
+Dialogue: 0,0:06:29.77,0:06:31.44,Default,,0,0,0,,Pretend none of this happened\Nfrom the start.
+Dialogue: 0,0:06:31.52,0:06:33.36,Default,,0,0,0,,You better knock it off!
+Dialogue: 0,0:06:33.44,0:06:35.23,Default,,0,0,0,,Hey! I'm not done with you!
+Dialogue: 0,0:06:36.57,0:06:38.95,Default,,0,0,0,,David… Tell me I can do it.
+Dialogue: 0,0:06:39.03,0:06:42.08,Default,,0,0,0,,-What… But I thought you didn't wanna--\N-Say it!
+Dialogue: 0,0:06:42.16,0:06:43.62,Default,,0,0,0,,You…
+Dialogue: 0,0:06:43.70,0:06:46.25,Default,,0,0,0,,You don't get it. You don't understand.
+Dialogue: 0,0:06:46.33,0:06:47.62,Default,,0,0,0,,We can't just leave.
+Dialogue: 0,0:06:48.45,0:06:50.66,Default,,0,0,0,,Arasaka is always watching.
+Dialogue: 0,0:06:50.75,0:06:52.88,Default,,0,0,0,,Always. We can't just call it off.
+Dialogue: 0,0:06:53.46,0:06:57.34,Default,,0,0,0,,We don't have a choice. I know that.\NI just…
+Dialogue: 0,0:06:58.05,0:07:00.51,Default,,0,0,0,,I need to hear you say it.
+Dialogue: 0,0:07:01.01,0:07:02.47,Default,,0,0,0,,Please…
+Dialogue: 0,0:07:05.76,0:07:09.39,Default,,0,0,0,,Look. I'm sorry. But I…
+Dialogue: 0,0:07:10.10,0:07:11.85,Default,,0,0,0,,I need you to do this.
+Dialogue: 0,0:07:13.35,0:07:15.27,Default,,0,0,0,,I believe in you, Lucy.
+Dialogue: 0,0:07:17.32,0:07:19.61,Default,,0,0,0,,-Fine. I'll do it.\N-What?
+Dialogue: 0,0:07:19.69,0:07:21.61,Default,,0,0,0,,But David has to come with me.
+Dialogue: 0,0:07:21.70,0:07:23.70,Default,,0,0,0,,And Maine? He can't be in the room.
+Dialogue: 0,0:07:23.78,0:07:26.12,Default,,0,0,0,,My conditions. Take it or leave it.
+Dialogue: 0,0:07:29.20,0:07:30.24,Default,,0,0,0,,Fine. Whatever.
+Dialogue: 0,0:07:30.33,0:07:34.13,Default,,0,0,0,,But you'll have to keep us in the loop.\NPing us every quarter hour.
+Dialogue: 0,0:07:34.21,0:07:35.46,Default,,0,0,0,,You've got until dawn.
+Dialogue: 0,0:07:35.54,0:07:37.25,Default,,0,0,0,,Don't fuck this up!
+Dialogue: 0,0:07:38.30,0:07:40.76,Default,,0,0,0,,David! Where's the lead head?
+Dialogue: 0,0:07:43.72,0:07:44.89,Default,,0,0,0,,{\i1}Hell, if I know.{\i0}
+Dialogue: 0,0:07:52.85,0:07:54.10,Default,,0,0,0,,Maine!
+Dialogue: 0,0:07:56.81,0:07:58.35,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:58.44,0:07:59.40,Default,,0,0,0,,Dorio…
+Dialogue: 0,0:08:00.65,0:08:03.65,Default,,0,0,0,,Hey, wouldn't it be safer\Nto have Dorio as backup?
+Dialogue: 0,0:08:03.74,0:08:05.24,Default,,0,0,0,,Grow a spine.
+Dialogue: 0,0:08:05.32,0:08:06.36,Default,,0,0,0,,Like why didn't you…
+Dialogue: 0,0:08:07.83,0:08:09.92,Default,,0,0,0,,You could've told me earlier.
+Dialogue: 0,0:08:09.99,0:08:12.28,Default,,0,0,0,,And I don't get it,\Nwhy we gotta do this alone?
+Dialogue: 0,0:08:12.37,0:08:13.75,Default,,0,0,0,,David.
+Dialogue: 0,0:08:22.17,0:08:23.71,Default,,0,0,0,,Can I ask you something?
+Dialogue: 0,0:08:25.01,0:08:27.35,Default,,0,0,0,,Uh, deep-dive port…
+Dialogue: 0,0:08:27.43,0:08:30.18,Default,,0,0,0,,Why did you hide it? Keep it a secret?
+Dialogue: 0,0:08:35.23,0:08:36.11,Default,,0,0,0,,Jacking in now…
+Dialogue: 0,0:08:40.32,0:08:41.53,Default,,0,0,0,,David…
+Dialogue: 0,0:08:41.61,0:08:42.65,Default,,0,0,0,,Yeah?
+Dialogue: 0,0:08:45.07,0:08:46.28,Default,,0,0,0,,I'm going in.
+Dialogue: 0,0:08:49.95,0:08:51.79,Default,,0,0,0,,{\i1}The fact that there's a trap here{\i0}
+Dialogue: 0,0:08:51.87,0:08:54.67,Default,,0,0,0,,{\i1}means there's gotta be a way{\i0}\N{\i1}to get inside.{\i0}
+Dialogue: 0,0:09:05.47,0:09:08.31,Default,,0,0,0,,{\i1}Alright, okay. Maine. Where's he?{\i0}
+Dialogue: 0,0:09:08.39,0:09:09.89,Default,,0,0,0,,{\i1}Maine? Cooling off.{\i0}
+Dialogue: 0,0:09:10.72,0:09:13.64,Default,,0,0,0,,{\i1}Hey, Dorio… You sure we gotta…{\i0}
+Dialogue: 0,0:09:13.72,0:09:16.64,Default,,0,0,0,,{\i1}-Huh?{\i0}\N{\i1}-No, forget it. Never mind.{\i0}
+Dialogue: 0,0:09:19.98,0:09:21.27,Default,,0,0,0,,Are we gonna kill him?
+Dialogue: 0,0:09:22.15,0:09:25.11,Default,,0,0,0,,We need a Plan B\Njust in case she doesn't make it.
+Dialogue: 0,0:09:26.15,0:09:27.86,Default,,0,0,0,,Plan A, B, or Z.
+Dialogue: 0,0:09:27.95,0:09:30.12,Default,,0,0,0,,It should've never have to come to this.
+Dialogue: 0,0:09:31.16,0:09:32.37,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:33.45,0:09:35.16,Default,,0,0,0,,{\i1}Yeah, what? What do you want?{\i0}
+Dialogue: 0,0:09:35.25,0:09:36.88,Default,,0,0,0,,{\i1}The data. Do you have it?{\i0}
+Dialogue: 0,0:09:36.96,0:09:38.13,Default,,0,0,0,,{\i1}We're working on it.{\i0}
+Dialogue: 0,0:09:38.21,0:09:41.76,Default,,0,0,0,,{\i1}A delay? Who's this on?{\i0}
+Dialogue: 0,0:09:41.84,0:09:43.72,Default,,0,0,0,,{\i1}Christ, what? Twenty questions?{\i0}
+Dialogue: 0,0:09:43.80,0:09:46.51,Default,,0,0,0,,{\i1}Transparency, Maine. What you, we agreed.{\i0}
+Dialogue: 0,0:09:46.59,0:09:47.76,Default,,0,0,0,,{\i1}Huh?{\i0}
+Dialogue: 0,0:09:47.84,0:09:50.01,Default,,0,0,0,,{\i1}And Kiwi? Can you do it without her?{\i0}
+Dialogue: 0,0:09:50.09,0:09:52.76,Default,,0,0,0,,{\i1}How… Shit. Falco talked.{\i0}
+Dialogue: 0,0:09:53.51,0:09:56.43,Default,,0,0,0,,{\i1}You're willing to bet everything{\i0}\N{\i1}on a backup runner?{\i0}
+Dialogue: 0,0:09:56.52,0:09:57.77,Default,,0,0,0,,{\i1}Absolutely.{\i0}
+Dialogue: 0,0:09:57.85,0:09:59.35,Default,,0,0,0,,{\i1}Tick tock, Maine.{\i0}
+Dialogue: 0,0:09:59.44,0:10:01.90,Default,,0,0,0,,{\i1}Arasake is still short one executive.{\i0}
+Dialogue: 0,0:10:01.98,0:10:04.82,Default,,0,0,0,,{\i1}I trust you understand.{\i0}\N{\i1}There is no room for error.{\i0}
+Dialogue: 0,0:10:04.90,0:10:06.19,Default,,0,0,0,,{\i1}Made that clear.{\i0}
+Dialogue: 0,0:10:07.82,0:10:09.03,Default,,0,0,0,,What?
+Dialogue: 0,0:10:09.91,0:10:11.79,Default,,0,0,0,,The fuck you staring at, Faraday?
+Dialogue: 0,0:10:20.63,0:10:22.21,Default,,0,0,0,,{\i1}It's glitching out…{\i0}
+Dialogue: 0,0:10:22.29,0:10:25.21,Default,,0,0,0,,Shit, really? Now of all times!
+Dialogue: 0,0:10:29.01,0:10:32.10,Default,,0,0,0,,Wait… Wait, please!
+Dialogue: 0,0:10:32.18,0:10:33.35,Default,,0,0,0,,David!
+Dialogue: 0,0:10:36.31,0:10:38.85,Default,,0,0,0,,Maine! Snap out of it!
+Dialogue: 0,0:10:38.93,0:10:40.10,Default,,0,0,0,,Hey!
+Dialogue: 0,0:10:40.85,0:10:43.23,Default,,0,0,0,,{\i1}He's waking up!{\i0}
+Dialogue: 0,0:10:44.23,0:10:45.57,Default,,0,0,0,,{\i1}What are you doing, David?{\i0}
+Dialogue: 0,0:10:51.53,0:10:54.99,Default,,0,0,0,,I was right, it was you… You're David…
+Dialogue: 0,0:10:55.58,0:10:56.75,Default,,0,0,0,,You know my name?
+Dialogue: 0,0:10:57.91,0:11:00.75,Default,,0,0,0,,There is much I know about you.
+Dialogue: 0,0:11:00.83,0:11:04.63,Default,,0,0,0,,The incident of my son at the Academy…
+Dialogue: 0,0:11:06.96,0:11:07.84,Default,,0,0,0,,Despite that,
+Dialogue: 0,0:11:07.92,0:11:11.17,Default,,0,0,0,,I was the one who insisted\Nthat you be readmitted at once.
+Dialogue: 0,0:11:11.26,0:11:12.43,Default,,0,0,0,,You did?
+Dialogue: 0,0:11:12.51,0:11:16.93,Default,,0,0,0,,Please, David.\NYou can help to stop all of this.
+Dialogue: 0,0:11:17.01,0:11:19.76,Default,,0,0,0,,I'm begging you. I do not wish to die.
+Dialogue: 0,0:11:19.85,0:11:23.65,Default,,0,0,0,,-We just need the data. We're not--\N-You're so naive, boy!
+Dialogue: 0,0:11:25.19,0:11:26.90,Default,,0,0,0,,I've seen their faces!
+Dialogue: 0,0:11:26.98,0:11:29.65,Default,,0,0,0,,You think Arasaka won't hunt them down?
+Dialogue: 0,0:11:30.74,0:11:35.12,Default,,0,0,0,,Just think. Why would I revoke\Nyour expulsion after what happened?
+Dialogue: 0,0:11:35.20,0:11:38.41,Default,,0,0,0,,You have demonstrated unique potential.
+Dialogue: 0,0:11:38.49,0:11:41.66,Default,,0,0,0,,Arasaka sees in you a valuable asset.
+Dialogue: 0,0:11:42.33,0:11:45.92,Default,,0,0,0,,A rich, bright future awaits you, David!
+Dialogue: 0,0:11:46.00,0:11:48.04,Default,,0,0,0,,Do not throw your life away!
+Dialogue: 0,0:11:58.39,0:11:59.81,Default,,0,0,0,,{\i1}Bingo.{\i0}
+Dialogue: 0,0:12:11.28,0:12:13.45,Default,,0,0,0,,I can't let you go. I just can't.
+Dialogue: 0,0:12:13.53,0:12:15.99,Default,,0,0,0,,Then get in contact with Arasaka.
+Dialogue: 0,0:12:16.07,0:12:19.03,Default,,0,0,0,,This madness can all be over\Nin less than five minutes.
+Dialogue: 0,0:12:19.12,0:12:20.87,Default,,0,0,0,,That's not what I mean!
+Dialogue: 0,0:12:20.95,0:12:22.33,Default,,0,0,0,,I can't do that to my crew.
+Dialogue: 0,0:12:22.41,0:12:26.33,Default,,0,0,0,,Foolish boy!\NCan you not see that they're using you?
+Dialogue: 0,0:12:26.42,0:12:28.84,Default,,0,0,0,,And Arasaka won't?
+Dialogue: 0,0:12:28.92,0:12:29.92,Default,,0,0,0,,{\i1}You are blind.{\i0}
+Dialogue: 0,0:12:30.00,0:12:34.71,Default,,0,0,0,,{\i1}You still don't get it. Who do you think{\i0}\N{\i1}paid to make your stunt possible?{\i0}
+Dialogue: 0,0:12:34.80,0:12:38.60,Default,,0,0,0,,{\i1}It is the Militech.{\i0}\N{\i1}All roads lead to the megacorps.{\i0}
+Dialogue: 0,0:12:38.68,0:12:41.89,Default,,0,0,0,,No matter how high you rise,\Nor you believe you can,
+Dialogue: 0,0:12:41.97,0:12:44.93,Default,,0,0,0,,you will never escape our shadow.
+Dialogue: 0,0:12:45.02,0:12:46.10,Default,,0,0,0,,But that's…
+Dialogue: 0,0:13:05.08,0:13:06.50,Default,,0,0,0,,David, you there?
+Dialogue: 0,0:13:07.58,0:13:10.79,Default,,0,0,0,,Martinez. Tell me…
+Dialogue: 0,0:13:10.88,0:13:14.26,Default,,0,0,0,,Just tell me what is it you want?
+Dialogue: 0,0:13:14.84,0:13:16.30,Default,,0,0,0,,What I want?
+Dialogue: 0,0:13:19.80,0:13:22.14,Default,,0,0,0,,-David! What the fuck is this?\N-Why is he awake?
+Dialogue: 0,0:13:22.72,0:13:25.01,Default,,0,0,0,,Where's the damn tranq… Get him!
+Dialogue: 0,0:13:26.85,0:13:28.77,Default,,0,0,0,,What? The fuck was that?
+Dialogue: 0,0:13:28.85,0:13:30.23,Default,,0,0,0,,No!
+Dialogue: 0,0:13:30.31,0:13:32.10,Default,,0,0,0,,He kicks it! This is over!
+Dialogue: 0,0:13:32.19,0:13:33.07,Default,,0,0,0,,Hey, David!
+Dialogue: 0,0:13:33.15,0:13:36.70,Default,,0,0,0,,Snap out of it, damn it!\NYou were the one who got her in, right?
+Dialogue: 0,0:13:36.78,0:13:38.41,Default,,0,0,0,,So yank her out!
+Dialogue: 0,0:13:38.99,0:13:41.28,Default,,0,0,0,,Dorio!\NLucy's still stuck in deep-dive!
+Dialogue: 0,0:13:41.37,0:13:44.04,Default,,0,0,0,,-Are you kidding me?\N-Come on, hurry! Just cut the link!
+Dialogue: 0,0:13:46.08,0:13:47.79,Default,,0,0,0,,Okay! Pull her now!
+Dialogue: 0,0:14:01.47,0:14:02.64,Default,,0,0,0,,How's the data?
+Dialogue: 0,0:14:02.72,0:14:04.89,Default,,0,0,0,,You jabbed him after he flatlined\Nso it's probably fine.
+Dialogue: 0,0:14:06.89,0:14:08.06,Default,,0,0,0,,David!
+Dialogue: 0,0:14:08.14,0:14:09.64,Default,,0,0,0,,Yeah, Lucy's all right…
+Dialogue: 0,0:14:12.36,0:14:15.53,Default,,0,0,0,,Start talking!\NWhat the fuck were you thinking?
+Dialogue: 0,0:14:16.32,0:14:20.41,Default,,0,0,0,,Me? What the fuck were you thinking?\NWere you doing?
+Dialogue: 0,0:14:20.49,0:14:22.08,Default,,0,0,0,,What the hell did you say?
+Dialogue: 0,0:14:22.16,0:14:25.58,Default,,0,0,0,,Punching out Kiwi.\NDropping all this shit on Lucy.
+Dialogue: 0,0:14:25.66,0:14:28.12,Default,,0,0,0,,You were the one fucking around. The fuck!
+Dialogue: 0,0:14:28.21,0:14:29.92,Default,,0,0,0,,Don't you start, kid.
+Dialogue: 0,0:14:30.00,0:14:31.42,Default,,0,0,0,,Maine! David!
+Dialogue: 0,0:14:31.50,0:14:34.30,Default,,0,0,0,,Jammer got fried when Tanaka flatlined!
+Dialogue: 0,0:14:34.38,0:14:36.63,Default,,0,0,0,,The Trauma Team caught the fucking sig!
+Dialogue: 0,0:14:36.71,0:14:37.92,Default,,0,0,0,,Motherfuck!
+Dialogue: 0,0:14:40.38,0:14:42.51,Default,,0,0,0,,David, we got-- You hear me?
+Dialogue: 0,0:14:42.60,0:14:45.19,Default,,0,0,0,,-Now prepare the wheels! Quick!\N-[crashing[
+Dialogue: 0,0:14:45.26,0:14:47.76,Default,,0,0,0,,Get it together, David!
+Dialogue: 0,0:14:47.85,0:14:49.81,Default,,0,0,0,,You signed up for this shit, do it!
+Dialogue: 0,0:14:51.60,0:14:53.89,Default,,0,0,0,,Wait in the ride. We'll catch up.
+Dialogue: 0,0:14:53.98,0:14:54.90,Default,,0,0,0,,Got it!
+Dialogue: 0,0:14:57.36,0:14:59.40,Default,,0,0,0,,Fucking Platinum premium plan service…
+Dialogue: 0,0:14:59.49,0:15:00.95,Default,,0,0,0,,Dorio!
+Dialogue: 0,0:15:05.49,0:15:07.91,Default,,0,0,0,,{\i1}Registering gunfire{\i0}\N{\i1}in the service area.{\i0}
+Dialogue: 0,0:15:08.00,0:15:09.96,Default,,0,0,0,,{\i1}Possible hostiles present.{\i0}
+Dialogue: 0,0:15:10.04,0:15:12.63,Default,,0,0,0,,{\i1}Requesting NCPD backup in force.{\i0}
+Dialogue: 0,0:15:23.93,0:15:27.73,Default,,0,0,0,,-David?\N-Lucy! You okay?
+Dialogue: 0,0:15:28.35,0:15:30.56,Default,,0,0,0,,What's going on? What happened?
+Dialogue: 0,0:15:30.64,0:15:32.85,Default,,0,0,0,,Tanaka came too, then he short-circuited
+Dialogue: 0,0:15:32.94,0:15:35.23,Default,,0,0,0,,for some reason.
+Dialogue: 0,0:15:35.31,0:15:37.73,Default,,0,0,0,,Something strange happen\Nwhile you were under?
+Dialogue: 0,0:15:37.82,0:15:39.74,Default,,0,0,0,,Maine and Dorio, where are they?
+Dialogue: 0,0:15:39.82,0:15:41.41,Default,,0,0,0,,They're already moving Tanaka.
+Dialogue: 0,0:15:42.53,0:15:43.37,Default,,0,0,0,,But he's dead.
+Dialogue: 0,0:15:43.45,0:15:46.70,Default,,0,0,0,,-We saved him.\N-What? Why?
+Dialogue: 0,0:15:46.78,0:15:49.03,Default,,0,0,0,,What do you mean?\NWe still need the data.
+Dialogue: 0,0:15:49.12,0:15:51.25,Default,,0,0,0,,But there's no point. Tanaka was a bust!
+Dialogue: 0,0:15:52.21,0:15:54.30,Default,,0,0,0,,There was no data.
+Dialogue: 0,0:15:55.88,0:15:57.26,Default,,0,0,0,,{\i1}It can't be…{\i0}
+Dialogue: 0,0:15:58.00,0:16:00.63,Default,,0,0,0,,Fuck. We're definitely\Non Arasaka's radar now.
+Dialogue: 0,0:16:00.71,0:16:03.88,Default,,0,0,0,,Maine! Your meds!\NDon't forget them.
+Dialogue: 0,0:16:03.97,0:16:05.81,Default,,0,0,0,,Just took a shot!
+Dialogue: 0,0:16:05.89,0:16:06.85,Default,,0,0,0,,Don't move!
+Dialogue: 0,0:16:14.85,0:16:19.15,Default,,0,0,0,,Fuck! Why's NCPD always fast\Nwhen it comes to us?
+Dialogue: 0,0:16:20.03,0:16:21.66,Default,,0,0,0,,Back up! Go to the back!
+Dialogue: 0,0:16:23.24,0:16:25.33,Default,,0,0,0,,Shit! He won't pick up!
+Dialogue: 0,0:16:26.24,0:16:27.16,Default,,0,0,0,,David!
+Dialogue: 0,0:16:27.24,0:16:29.41,Default,,0,0,0,,-Where are you going?\N-I'm going to help them.
+Dialogue: 0,0:16:29.49,0:16:32.03,Default,,0,0,0,,Dumbass!\NWhat if they slip out another way?
+Dialogue: 0,0:16:32.12,0:16:33.29,Default,,0,0,0,,We wait here.
+Dialogue: 0,0:16:41.38,0:16:43.59,Default,,0,0,0,,-No! I can't wait!\N-David!
+Dialogue: 0,0:16:43.67,0:16:47.26,Default,,0,0,0,,What's got you so spooked?\NThey should be back now. Something's off.
+Dialogue: 0,0:16:47.34,0:16:49.97,Default,,0,0,0,,Wait! I got another sig.
+Dialogue: 0,0:16:50.06,0:16:53.06,Default,,0,0,0,,Not just NCPD. Trauma's here too.
+Dialogue: 0,0:16:53.73,0:16:55.06,Default,,0,0,0,,It means they're surrounded.
+Dialogue: 0,0:16:55.14,0:16:56.14,Default,,0,0,0,,Then we gotta help.
+Dialogue: 0,0:16:56.23,0:16:58.32,Default,,0,0,0,,No, you can't!\NYou got a death wish?
+Dialogue: 0,0:17:06.41,0:17:09.50,Default,,0,0,0,,It'll be okay. I'll come back.
+Dialogue: 0,0:17:09.58,0:17:10.50,Default,,0,0,0,,Listen…
+Dialogue: 0,0:17:10.58,0:17:13.62,Default,,0,0,0,,The situation looks bad,\Nno matter how you slice it.
+Dialogue: 0,0:17:13.70,0:17:15.24,Default,,0,0,0,,We need to cut our losses and run.
+Dialogue: 0,0:17:15.33,0:17:18.33,Default,,0,0,0,,You hear them fighting, don't you?\NThey're still alive in there!
+Dialogue: 0,0:17:20.04,0:17:22.54,Default,,0,0,0,,You're sure not acting yourself today,\NLucy.
+Dialogue: 0,0:17:22.63,0:17:24.72,Default,,0,0,0,,You saw something in there, didn't you?
+Dialogue: 0,0:17:24.80,0:17:25.97,Default,,0,0,0,,In Tanaka's neural net…
+Dialogue: 0,0:17:26.05,0:17:29.14,Default,,0,0,0,,I just… I only wanted …
+Dialogue: 0,0:17:30.60,0:17:32.35,Default,,0,0,0,,Lucy?
+Dialogue: 0,0:17:33.14,0:17:34.35,Default,,0,0,0,,Aren't you gonna say
+Dialogue: 0,0:17:34.43,0:17:36.27,Default,,0,0,0,,that you believe in me, too?
+Dialogue: 0,0:17:56.16,0:17:57.24,Default,,0,0,0,,The fuck you doing, Maine?
+Dialogue: 0,0:17:57.83,0:17:58.92,Default,,0,0,0,,Get it together…
+Dialogue: 0,0:18:04.46,0:18:06.75,Default,,0,0,0,,Shit! That fucking gonk…
+Dialogue: 0,0:18:12.43,0:18:14.39,Default,,0,0,0,,-{\i1}Hold your fire!{\i0}\N-{\i1}Huh?{\i0}
+Dialogue: 0,0:18:14.47,0:18:16.35,Default,,0,0,0,,{\i1}He's got a platinum client hostage!{\i0}
+Dialogue: 0,0:18:16.43,0:18:17.26,Default,,0,0,0,,{\i1}Not our problem!{\i0}
+Dialogue: 0,0:18:45.67,0:18:46.88,Default,,0,0,0,,Dorio…
+Dialogue: 0,0:18:46.96,0:18:50.13,Default,,0,0,0,,{\i1}Maine… I'm on my way.{\i0}
+Dialogue: 0,0:18:51.43,0:18:53.39,Default,,0,0,0,,{\i1}Just…{\i0}
+Dialogue: 0,0:18:53.47,0:18:55.64,Default,,0,0,0,,{\i1}Just tell me I can do this.{\i0}
+Dialogue: 0,0:19:07.44,0:19:10.86,Default,,0,0,0,,Is this… Is this my fault?
+Dialogue: 0,0:19:19.04,0:19:22.67,Default,,0,0,0,,Freeze! Weapons down,\Nhands behind your head!
+Dialogue: 0,0:19:23.33,0:19:24.25,Default,,0,0,0,,Last warning!
+Dialogue: 0,0:19:33.84,0:19:35.97,Default,,0,0,0,,Platinum client confirmed dead.
+Dialogue: 0,0:19:36.05,0:19:37.68,Default,,0,0,0,,Hey.
+Dialogue: 0,0:19:38.43,0:19:39.43,Default,,0,0,0,,This mess my fault?
+Dialogue: 0,0:19:41.19,0:19:42.98,Default,,0,0,0,,It's cyberpsychosis!
+Dialogue: 0,0:19:43.06,0:19:46.19,Default,,0,0,0,,-Flag MaxTac now…\N-He's killing us!
+Dialogue: 0,0:19:48.78,0:19:51.49,Default,,0,0,0,,Client has flatlined. Evacuate!
+Dialogue: 0,0:19:51.57,0:19:53.07,Default,,0,0,0,,What the fuck, we're leaving?
+Dialogue: 0,0:19:53.16,0:19:54.45,Default,,0,0,0,,Client policy's void!
+Dialogue: 0,0:19:54.53,0:19:57.45,Default,,0,0,0,,-This is your problem now!\N-Fuck that!
+Dialogue: 0,0:19:57.53,0:19:58.99,Default,,0,0,0,,He's here! Let's go!
+Dialogue: 0,0:20:18.60,0:20:20.81,Default,,0,0,0,,Shit!
+Dialogue: 0,0:20:29.32,0:20:31.16,Default,,0,0,0,,{\i1}David… You're hearing me?{\i0}
+Dialogue: 0,0:20:31.24,0:20:33.16,Default,,0,0,0,,{\i1}Maine's gone full psycho.{\i0}
+Dialogue: 0,0:20:33.74,0:20:37.29,Default,,0,0,0,,{\i1}They've called in MaxTac.{\i0}\N{\i1}Turn around. Come back…{\i0}
+Dialogue: 0,0:20:38.70,0:20:39.62,Default,,0,0,0,,Maine…
+Dialogue: 0,0:20:40.66,0:20:43.29,Default,,0,0,0,,Oh. Hey, kid.
+Dialogue: 0,0:20:43.37,0:20:45.16,Default,,0,0,0,,You holding up alright?
+Dialogue: 0,0:20:45.25,0:20:49.05,Default,,0,0,0,,Maine, I came to back you up…
+Dialogue: 0,0:20:49.13,0:20:50.59,Default,,0,0,0,,Dorio's dead.
+Dialogue: 0,0:20:50.67,0:20:53.30,Default,,0,0,0,,-She didn't make it.\N-Huh?
+Dialogue: 0,0:20:54.51,0:20:56.55,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:20:56.64,0:20:59.06,Default,,0,0,0,,The last thing I can do for her.
+Dialogue: 0,0:21:00.26,0:21:02.64,Default,,0,0,0,,We gotta Delta.
+Dialogue: 0,0:21:02.72,0:21:04.18,Default,,0,0,0,,Or we'll end up like her!
+Dialogue: 0,0:21:05.10,0:21:07.44,Default,,0,0,0,,No more running for me, doug.
+Dialogue: 0,0:21:07.52,0:21:10.19,Default,,0,0,0,,The reaper's finally calling my name.
+Dialogue: 0,0:21:11.28,0:21:12.70,Default,,0,0,0,,What are you saying?
+Dialogue: 0,0:21:16.28,0:21:20.08,Default,,0,0,0,,It's okay. I'll fight with you.
+Dialogue: 0,0:21:20.16,0:21:21.58,Default,,0,0,0,,David…
+Dialogue: 0,0:21:21.66,0:21:25.58,Default,,0,0,0,,I've made up my mind. I got your back!\NI'm getting you out of this, Maine!
+Dialogue: 0,0:21:27.87,0:21:29.83,Default,,0,0,0,,Damn it! Stop shaking!
+Dialogue: 0,0:21:29.92,0:21:33.51,Default,,0,0,0,,MaxTac, you freak! Come and get us!\NJust fucking try!
+Dialogue: 0,0:21:33.59,0:21:37.55,Default,,0,0,0,,I want to save you.\NWe're getting out of here, Maine.
+Dialogue: 0,0:21:37.63,0:21:40.59,Default,,0,0,0,,You and me. And then…
+Dialogue: 0,0:22:01.45,0:22:02.99,Default,,0,0,0,,David.
+Dialogue: 0,0:22:05.91,0:22:07.87,Default,,0,0,0,,You can't do it.
+Dialogue: 0,0:22:11.04,0:22:13.13,Default,,0,0,0,,I don't… Why would you…
+Dialogue: 0,0:22:14.17,0:22:15.13,Default,,0,0,0,,Why…
+Dialogue: 0,0:22:25.52,0:22:26.69,Default,,0,0,0,,This is it.
+Dialogue: 0,0:22:29.98,0:22:31.94,Default,,0,0,0,,It's the end of the line for me.
+Dialogue: 0,0:22:32.98,0:22:34.90,Default,,0,0,0,,But not for you.
+Dialogue: 0,0:22:34.98,0:22:37.65,Default,,0,0,0,,Fast is what you do best, ain't it?
+Dialogue: 0,0:22:38.82,0:22:40.16,Default,,0,0,0,,Just keep running.
